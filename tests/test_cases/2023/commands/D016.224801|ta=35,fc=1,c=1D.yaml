@@ -1,0 +1,18 @@
+# Synthetic decoder cases. The fixture year does not establish model-year support.
+command_id: D016.1EC6AE80.224801|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    SMART1_HVBAT_SOC: 43.3
+  response: 1EC6AE80056248015492
+- expected_values:
+    SMART1_HVBAT_SOC: 58.912
+  response: 1EC6AE80056248017310
+- expected_values:
+    SMART1_HVBAT_SOC: 88.17
+  response: 1EC6AE8005624801AC35
+- expected_values:
+    SMART1_HVBAT_SOC: 0
+  response: 1EC6AE80056248010000
+- expected_values:
+    SMART1_HVBAT_SOC: 100
+  response: 1EC6AE8005624801C350
